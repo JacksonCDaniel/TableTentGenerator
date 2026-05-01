@@ -41,9 +41,11 @@ Create CSV files with your table tent data. You need one file for each night:
 - `Tuesday Table Tents.csv`
 - `Wednesday Table Tents.csv`
 
-Each CSV should have **two columns** (header is optional):
-1. **Name** — Guest's full name (e.g., "John Smith")
-2. **Table Number** — Table number (see night-specific ranges below)
+Each CSV must include a header as the very first line, for example: `First and Last Name,Table Assignment`
+
+After the header, each row should contain two columns:
+- **First and Last Name** — Guest's full name (e.g., "John Smith")
+- **Table Assignment** — Table number and night suffix (e.g., "1A")
 
 **Table number ranges by night:**
 - **Monday:** 1A–12A
@@ -52,6 +54,7 @@ Each CSV should have **two columns** (header is optional):
 
 **Example format for Monday night:**
 ```
+First and Last Name,Table Assignment
 John Smith,1A
 Jane Doe,3A
 Robert Johnson,7A
