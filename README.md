@@ -85,6 +85,8 @@ The script will:
   - `Output/Tuesday Combined.docx`
   - `Output/Wednesday Combined.docx`
 
+Sample output: ![Screenshot of Microsoft Word with John Smith table tent](example-output.png)
+
 ### Step 4: Export to PDF
 
 For each combined docx file:
