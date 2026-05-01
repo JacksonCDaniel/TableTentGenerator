@@ -92,6 +92,8 @@ For each combined docx file:
 4. Click **Print**
 5. Choose a location and save as PDF (default options are fine)
 
+**Note:** Generating the PDF can take a while (a few minutes). You can watch the progress in the bottom-right corner of Word while the PDF is being created. If you try to open the PDF before it is done exporting, it will be empty and have 0 pages.
+
 You now have PDF table tents ready to print and use!
 
 ## Troubleshooting
